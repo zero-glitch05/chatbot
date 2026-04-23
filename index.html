@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Operasional Perusahaan</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="chat-container">
+            <div class="chat-header">
+                <h1>🏢 Chatbot Operasional</h1>
+                <p>Informasi Jam Kerja | Cuti | Fasilitas | Peraturan</p>
+                <div class="status">
+                    <span class="status-dot"></span>
+                    <span id="statusText">Online</span>
+                </div>
+            </div>
+            
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        Halo! 👋 Selamat datang di Chatbot Operasional Perusahaan.<br><br>
+                        Saya bisa membantu Anda terkait:<br>
+                        • 🕐 Jam kerja & absensi<br>
+                        • 📅 Cuti & izin<br>
+                        • 🎁 Fasilitas karyawan<br>
+                        • 📜 Peraturan & sanksi<br>
+                        • 📞 Kontak penting<br><br>
+                        Coba tanyakan: "jam kerja", "cara cuti", "fasilitas karyawan", atau "kontak HRD"
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="Tanyakan tentang operasional perusahaan..." onkeydown="if(event.key === 'Enter') kirimChat()">
+                <button onclick="kirimChat()">Kirim 📤</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="chat.js"></script>
+</body>
+</html>

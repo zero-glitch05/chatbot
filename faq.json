@@ -1,0 +1,154 @@
+{
+  "faq": [
+    {
+      "id": 1,
+      "kategori": "Jam Kerja",
+      "pertanyaan": "jam kerja",
+      "jawaban": "Jam kerja perusahaan: Senin-Jumat pukul 08.00 - 17.00 WIB. Istirahat 12.00 - 13.00 WIB."
+    },
+    {
+      "id": 2,
+      "kategori": "Jam Kerja",
+      "pertanyaan": "jam masuk",
+      "jawaban": "Jam masuk kerja pukul 08.00 WIB. Keterlambatan lebih dari 30 menit dianggap izin/sakit."
+    },
+    {
+      "id": 3,
+      "kategori": "Jam Kerja",
+      "pertanyaan": "jam pulang",
+      "jawaban": "Jam pulang kerja pukul 17.00 WIB, kecuali ada lembur sesuai kebijakan."
+    },
+    {
+      "id": 4,
+      "kategori": "Absensi",
+      "pertanyaan": "cara absen",
+      "jawaban": "Absen dilakukan melalui aplikasi HRIS atau fingerprint di lobby kantor. Absen maksimal pukul 08.15 WIB."
+    },
+    {
+      "id": 5,
+      "kategori": "Absensi",
+      "pertanyaan": "terlambat",
+      "jawaban": "Keterlambatan akan mengurangi tunjangan kehadiran. Lebih dari 3x terlambat dalam sebulan akan mendapat teguran tertulis."
+    },
+    {
+      "id": 6,
+      "kategori": "Cuti",
+      "pertanyaan": "cuti tahunan",
+      "jawaban": "Setiap karyawan berhak 12 hari cuti tahunan. Pengajuan minimal 7 hari sebelum cuti."
+    },
+    {
+      "id": 7,
+      "kategori": "Cuti",
+      "pertanyaan": "cara mengajukan cuti",
+      "jawaban": "Ajukan cuti melalui aplikasi HRIS atau form cuti yang disetujui atasan langsung."
+    },
+    {
+      "id": 8,
+      "kategori": "Cuti",
+      "pertanyaan": "cuti sakit",
+      "jawaban": "Cuti sakit wajib disertai surat dokter. Maksimal 14 hari berturut-turut. Informasikan ke atasan sebelum jam kerja."
+    },
+    {
+      "id": 9,
+      "kategori": "Cuti",
+      "pertanyaan": "cuti darurat",
+      "jawaban": "Cuti darurat diberikan 3 hari untuk: anggota keluarga inti meninggal, bencana alam, atau kondisi darurat lain."
+    },
+    {
+      "id": 10,
+      "kategori": "Cuti",
+      "pertanyaan": "cuti hamil",
+      "jawaban": "Karyawati hamil berhak cuti 3 bulan sebelum dan 3 bulan setelah melahirkan (total 6 bulan)."
+    },
+    {
+      "id": 11,
+      "kategori": "Fasilitas",
+      "pertanyaan": "fasilitas karyawan",
+      "jawaban": "Fasilitas karyawan: BPJS Kesehatan, BPJS Ketenagakerjaan, THR, bonus tahunan, dan tunjangan transportasi Rp 500.000/bulan."
+    },
+    {
+      "id": 12,
+      "kategori": "Fasilitas",
+      "pertanyaan": "jaminan kesehatan",
+      "jawaban": "Perusahaan mendaftarkan seluruh karyawan ke BPJS Kesehatan kelas 1."
+    },
+    {
+      "id": 13,
+      "kategori": "Fasilitas",
+      "pertanyaan": "uang makan",
+      "jawaban": "Uang makan diberikan Rp 25.000/hari untuk karyawan yang lembur minimal 2 jam."
+    },
+    {
+      "id": 14,
+      "kategori": "Fasilitas",
+      "pertanyaan": "transportasi",
+      "jawaban": "Tunjangan transportasi Rp 500.000/bulan. Untuk karyawan shift malam disediakan antar jemput."
+    },
+    {
+      "id": 15,
+      "kategori": "Peraturan",
+      "pertanyaan": "aturan berpakaian",
+      "jawaban": "Dress code: Senin-Kamis: kemeja + celana panjang/rok; Jumat: batik; Hari besar: bebas rapi."
+    },
+    {
+      "id": 16,
+      "kategori": "Peraturan",
+      "pertanyaan": "larangan",
+      "jawaban": "Dilarang: merokok di dalam gedung, menggunakan HP saat rapat, datang dalam keadaan mabuk, atau membawa senjata tajam."
+    },
+    {
+      "id": 17,
+      "kategori": "Peraturan",
+      "pertanyaan": "sanksi",
+      "jawaban": "Sanksi: teguran lisan (1x), teguran tertulis (2x), skorsing (3x), pemutusan hubungan kerja (PHK)."
+    },
+    {
+      "id": 18,
+      "kategori": "Pengajuan",
+      "pertanyaan": "izin",
+      "jawaban": "Izin tidak masuk wajib memberitahu atasan minimal 1 jam sebelum jam kerja. Izin melalui WhatsApp atau telepon."
+    },
+    {
+      "id": 19,
+      "kategori": "Pengajuan",
+      "pertanyaan": "lembur",
+      "jawaban": "Lembur dihitung per jam: 1,5x gaji per jam untuk jam pertama, 2x untuk jam berikutnya. Maksimal 3 jam/hari."
+    },
+    {
+      "id": 20,
+      "kategori": "Pengajuan",
+      "pertanyaan": "reimburse",
+      "jawaban": "Pengajuan reimburse biaya dinas maksimal 7 hari setelah pengeluaran. Sertakan bukti nota/kwitansi."
+    },
+    {
+      "id": 21,
+      "kategori": "Kontak",
+      "pertanyaan": "kontak HRD",
+      "jawaban": "HRD: Bapak Budi (0812-3456-7890) atau email: hrd@perusahaan.com"
+    },
+    {
+      "id": 22,
+      "kategori": "Kontak",
+      "pertanyaan": "kontak IT support",
+      "jawaban": "IT Support: Bapak Joko (0812-3456-7891) atau email: it@perusahaan.com"
+    },
+    {
+      "id": 23,
+      "kategori": "Kontak",
+      "pertanyaan": "sekurity",
+      "jawaban": "Pos Satpam 24 jam: (021) 555-1234"
+    },
+    {
+      "id": 24,
+      "kategori": "Lainnya",
+      "pertanyaan": "seragam kerja",
+      "jawaban": "Seragam kerja diberikan 2 stik setahun untuk karyawan operasional. Karyawan kantor mengikuti dress code."
+    },
+    {
+      "id": 25,
+      "kategori": "Lainnya",
+      "pertanyaan": "parkir",
+      "jawaban": "Area parkir tersedia di basement. Motor gratis, mobil Rp 5.000/hari."
+    }
+  ]
+}
